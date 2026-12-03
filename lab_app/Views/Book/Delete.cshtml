@@ -1,0 +1,30 @@
+﻿@model lab_app.Models.Book
+
+@{
+    ViewData["Title"] = "Usuń książkę";
+}
+
+<h2>Usuń książkę</h2>
+
+<div class="alert alert-warning">
+    Czy na pewno chcesz usunąć tę książkę?
+</div>
+
+<h4>@Model.Title</h4>
+
+<p><strong>Autor:</strong> @Model.Author</p>
+<p><strong>ISBN:</strong> @Model.Isbn</p>
+<p><strong>Cena:</strong> @Model.Price zł</p>
+
+<form asp-action="Delete"
+      asp-route-id="@Model.Id"
+      method="post">
+
+    <button type="submit" class="btn btn-danger">
+        Tak, usuń książkę
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Anuluj
+    </a>
+</form>

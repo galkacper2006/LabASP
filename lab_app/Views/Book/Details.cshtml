@@ -1,3 +1,45 @@
-[HttpGet("Book/Details/{id:int}")]
-public async Task<IActionResult> Details(int id) { … }
-<h2>Szczegóły książki nr @ViewBag.Id</h2>
+@model lab_app.Models.Book
+
+@{
+    ViewData["Title"] = "Szczegóły książki";
+}
+
+<h2>@Model.Title</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Autor</th>
+        <td>@Model.Author</td>
+    </tr>
+    <tr>
+        <th>ISBN</th>
+        <td>@Model.Isbn</td>
+    </tr>
+    <tr>
+        <th>Data wydania</th>
+        <td>@Model.PublicationDate?.ToString("yyyy-MM-dd")</td>
+    </tr>
+    <tr>
+        <th>Liczba stron</th>
+        <td>@Model.NumPages</td>
+    </tr>
+    <tr>
+        <th>Cena</th>
+        <td>@Model.Price.ToString("0.00") zł</td>
+    </tr>
+    <tr>
+        <th>Wydawca</th>
+        <td>@(Model.Publisher ?? "Brak danych")</td>
+    </tr>
+</table>
+
+<a asp-action="Edit"
+   asp-route-id="@Model.Id"
+   class="btn btn-warning">
+    Edytuj
+</a>
+
+<a asp-action="Index"
+   class="btn btn-secondary">
+    Powrót
+</a>

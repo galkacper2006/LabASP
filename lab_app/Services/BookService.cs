@@ -67,6 +67,11 @@ public class BookService : IBookService
             .Skip((page - 1) * pageSize)
             .Take(pageSize)
             .ToListAsync();
+        
+        Console.WriteLine(
+            "Śledzone encje: " +
+            _db.ChangeTracker.Entries().Count());
+
 
         return new PagedResult<Book>(
             items, page, pageSize, total);

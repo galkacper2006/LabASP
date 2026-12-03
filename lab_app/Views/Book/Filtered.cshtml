@@ -1,0 +1,47 @@
+﻿@model IReadOnlyList<lab_app.Models.Book>
+
+@{
+    ViewData["Title"] = ViewBag.Heading ?? "Książki";
+}
+
+<h2>@ViewBag.Heading</h2>
+
+@if (Model.Count == 0)
+{
+    <div class="alert alert-info">
+        Nie znaleziono książek.
+    </div>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>Tytuł</th>
+            <th>Autor</th>
+            <th>Rok wydania</th>
+            <th>Akcje</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author</td>
+                <td>@book.PublicationDate?.Year</td>
+                <td>
+                    <a asp-action="Details"
+                       asp-route-id="@book.Id">
+                        Szczegóły
+                    </a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Index" class="btn btn-primary">
+    Powrót do książek
+</a>
