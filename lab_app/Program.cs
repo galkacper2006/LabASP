@@ -4,14 +4,13 @@ using lab_app.Filters;
 using lab_app.Data;
 using Microsoft.EntityFrameworkCore;
 using lab_app.Services;
+using lab_app.Gravity.Data;
 
 namespace lab_app;
 
 public class Program
 {
-    
     public static async Task Main(string[] args)
-
     {
         var builder = WebApplication.CreateBuilder(args);
 
@@ -29,10 +28,17 @@ public class Program
         builder.Services.AddDbContext<AppDbContext>(options =>
             options.UseSqlite(
                 builder.Configuration.GetConnectionString("Default")));
+
         builder.Services.AddScoped<IBookService, BookService>();
 
+        // LAB 5 - Database First + SQLite (gravity.db)
+        builder.Services.AddDbContext<GravityContext>(options =>
+            options.UseSqlite(
+                builder.Configuration.GetConnectionString("Gravity")));
+
         var app = builder.Build();
-        
+
+        // Migracje tylko dla bazy z Lab 4
         using (var scope = app.Services.CreateScope())
         {
             var db = scope.ServiceProvider
@@ -40,7 +46,6 @@ public class Program
 
             await db.Database.MigrateAsync();
         }
-
 
         app.UseMiddleware<RequestTimingMiddleware>();
 

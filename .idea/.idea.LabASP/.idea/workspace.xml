@@ -6,37 +6,28 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8f8cac4a-ae72-4fc2-9080-85055cb2cd4b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_38_[Changes]/apphost.exe" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_38_[Changes]/lab_app.AssemblyInfoInputs.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_38_[Changes]/lab_app.assets.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_38_[Changes]/project.nuget.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_38_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_38__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_41_[Changes]/apphost.exe" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_41_[Changes]/lab_app.AssemblyInfoInputs.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_41_[Changes]/lab_app.assets.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_41_[Changes]/project.nuget.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_41_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_41__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_46_[Changes]1/apphost.exe" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_46_[Changes]1/lab_app.AssemblyInfoInputs.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_46_[Changes]1/lab_app.assets.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_46_[Changes]1/project.nuget.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_46_[Changes]1/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_06_11_2026_18_46__Changes_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_09_11_2026_19_01_[Changes]/lab_app.AssemblyInfoInputs.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_09_11_2026_19_01_[Changes]/lab_app.assets.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_09_11_2026_19_01_[Changes]/project.nuget.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_09_11_2026_19_01_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_09_11_2026_19_01__Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_20_11_2026_18_54_[Changes]/apphost.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_20_11_2026_18_54_[Changes]/lab_app.assets.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_20_11_2026_18_54_[Changes]/project.nuget.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_20_11_2026_18_54_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_20_11_2026_18_54__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab_app/Controllers/BookController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/Controllers/BookController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab_app/Models/Book.cs" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/Models/Book.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab_app/Models/BookFormViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/Models/BookFormViewModel.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab_app/Views/Shared/_Layout.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/Views/Shared/_Layout.cshtml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/appsettings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.deps.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.dll" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.exe" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.runtimeconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.runtimeconfig.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.staticwebassets.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.staticwebassets.endpoints.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.staticwebassets.runtime.json" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/bin/Debug/net10.0/lab_app.staticwebassets.runtime.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/lab_app.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/lab_app.csproj" afterDir="false" />
@@ -45,6 +36,7 @@
       <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.csproj.AssemblyReference.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.csproj.CoreCompileInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.dll" beforeDir="false" afterPath="$PROJECT_DIR$/lab_app/obj/Debug/net10.0/lab_app.dll" afterDir="false" />
@@ -93,12 +85,12 @@
     &quot;assignee&quot;: &quot;galkacper2006&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/galkacper2006/LabASP.git&quot;,
-    &quot;accountId&quot;: &quot;70cd3a97-1be0-4125-b1ea-62c3e7f9c5e6&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/galkacper2006/LabASP.git",
+    "accountId": "256b03cf-61da-45f9-8b02-181f0b5e23b2"
   }
-}</component>
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/lab_app/Areas/Admin/Controllers/AuthorsController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/Areas/Admin/Controllers/DashboardController.cs" root0="FORCE_HIGHLIGHTING" />
@@ -107,6 +99,8 @@
     <setting file="file://$PROJECT_DIR$/lab_app/Areas/Admin/Views/Shared/Error.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/Filters/GlobalExceptionFilter.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/Filters/LogActionFilter.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/lab_app/Gravity/Data/GravityContext.Custom.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/lab_app/Gravity/Models/Metadata.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/Middleware/RequestTimingMiddleware.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/Middleware/RequestsStats.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/Models/Author.cs" root0="FORCE_HIGHLIGHTING" />
@@ -122,10 +116,10 @@
     <setting file="file://$PROJECT_DIR$/lab_app/Views/Home/Routes.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/lab_app/obj/lab_app.csproj.nuget.dgspec.json" root0="FORCE_HIGHLIGHTING" />
   </component>
-  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
-  <component name="KubernetesApiProvider"><![CDATA[{
-  "isMigrated": true
-}]]></component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
@@ -203,16 +197,22 @@
     ".NET Launch Settings Profile.lab_app: https.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "lab4",
+    "git-widget-placeholder": "lab5",
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "preferences.environmentSetup",
     "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "sqlite"
+    ]
   }
 }]]></component>
   <component name="RunManager" selected=".NET Launch Settings Profile.lab_app: https">
@@ -257,6 +257,7 @@
       <option name="presentableId" value="Default" />
       <updated>1793985403787</updated>
       <workItem from="1794012527018" duration="4422000" />
+      <workItem from="1796461126521" duration="3667000" />
     </task>
     <task id="LOCAL-00001" summary="Lab3 Init">
       <option name="closed" value="true" />
