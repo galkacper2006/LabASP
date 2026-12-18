@@ -66,6 +66,7 @@ public class Program
 
         app.MapStaticAssets();
 
+        // Trasy z Lab 3
         app.MapControllerRoute(
             "books-by-year",
             "books/year/{year:int:min(1450)}",
@@ -86,10 +87,18 @@ public class Program
             "docs/{*path}",
             new { controller = "Home", action = "Docs" });
 
+        // LAB 5 - Obszar Gravity
+        app.MapAreaControllerRoute(
+            name: "gravity-area",
+            areaName: "Gravity",
+            pattern: "Gravity/{controller=Books}/{action=Index}/{id?}");
+
+        // LAB 3 - Obszar Admin
         app.MapControllerRoute(
             "admin-area",
             "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}");
 
+        // Trasa domyślna
         app.MapControllerRoute(
             "default",
             "{controller=Home}/{action=Index}/{id?}")
