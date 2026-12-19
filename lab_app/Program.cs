@@ -5,6 +5,7 @@ using lab_app.Data;
 using Microsoft.EntityFrameworkCore;
 using lab_app.Services;
 using lab_app.Gravity.Data;
+using Microsoft.AspNetCore.Identity;
 
 namespace lab_app;
 
@@ -24,15 +25,35 @@ public class Program
         builder.Services.AddScoped<MeasureTimeFilter>();
         builder.Services.AddSingleton<RequestStats>();
 
-        // LAB 4 - Entity Framework Core + SQLite
+       
         builder.Services.AddDbContext<AppDbContext>(options =>
             options.UseSqlite(
                 builder.Configuration.GetConnectionString("Default")));
+        
+        builder.Services.AddIdentity<IdentityUser, IdentityRole>(options =>
+            {
+                options.Password.RequiredLength = 8;
+                options.Password.RequireDigit = true;
+                options.Password.RequireUppercase = true;
+                options.Password.RequireNonAlphanumeric = false;
+
+                options.User.RequireUniqueEmail = true;
+                options.Lockout.MaxFailedAccessAttempts = 5;
+            })
+            .AddEntityFrameworkStores<AppDbContext>()
+            .AddDefaultTokenProviders();
+
+        builder.Services.ConfigureApplicationCookie(options =>
+        {
+            options.LoginPath = "/Account/Login";
+            options.AccessDeniedPath = "/Account/AccessDenied";
+        });
+
 
         builder.Services.AddScoped<IBookService, BookService>();
         builder.Services.AddScoped<PublisherReportRepository>();
 
-        // LAB 5 - Database First + SQLite (gravity.db)
+        
         
         builder.Services.AddDbContext<GravityContext>(options =>
         {
@@ -48,7 +69,7 @@ public class Program
 
         var app = builder.Build();
 
-        // Migracje tylko dla bazy z Lab 4
+       
         using (var scope = app.Services.CreateScope())
         {
             var db = scope.ServiceProvider
@@ -72,11 +93,12 @@ public class Program
             "?code={0}");
 
         app.UseRouting();
+        app.UseAuthentication();
         app.UseAuthorization();
 
         app.MapStaticAssets();
 
-        // Trasy z Lab 3
+        
         app.MapControllerRoute(
             "books-by-year",
             "books/year/{year:int:min(1450)}",
@@ -97,18 +119,18 @@ public class Program
             "docs/{*path}",
             new { controller = "Home", action = "Docs" });
 
-        // LAB 5 - Obszar Gravity
+        
         app.MapAreaControllerRoute(
             name: "gravity-area",
             areaName: "Gravity",
             pattern: "Gravity/{controller=Books}/{action=Index}/{id?}");
 
-        // LAB 3 - Obszar Admin
+       
         app.MapControllerRoute(
             "admin-area",
             "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}");
 
-        // Trasa domyślna
+       
         app.MapControllerRoute(
             "default",
             "{controller=Home}/{action=Index}/{id?}")
