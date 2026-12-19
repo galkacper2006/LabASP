@@ -1,0 +1,101 @@
+
+@model lab_app.Services.PagedResult<lab_app.Gravity.Models.Book>
+
+@{
+    ViewData["Title"] = "Książki Gravity";
+    string search = ViewBag.Search as string ?? "";
+}
+
+<h1>Książki Gravity</h1>
+
+<p>
+    <a asp-area="Gravity"
+       asp-controller="Books"
+       asp-action="Create"
+       class="btn btn-primary">
+        Dodaj książkę
+    </a>
+</p>
+
+<form asp-area="Gravity"
+      asp-controller="Books"
+      asp-action="Index"
+      method="get"
+      class="d-flex gap-2 mb-3">
+    
+
+    <input type="text"
+           name="search"
+           value="@search"
+           class="form-control"
+           placeholder="Szukaj po tytule lub autorze" />
+
+    <button type="submit" class="btn btn-primary">
+        Szukaj
+    </button>
+</form>
+
+<p>
+    Znaleziono książek: <strong>@Model.TotalCount</strong>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Tytuł</th>
+            <th>ISBN-13</th>
+            <th>Autorzy</th>
+            <th>Liczba stron</th>
+            <th>Data wydania</th>
+            <th>Język</th>
+            <th>Wydawca</th>
+            <th>Akcje</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model.Items)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Isbn13</td>
+
+                <td>
+                    @(item.Authors.Any()
+                        ? string.Join(", ", item.Authors.Select(a => a.AuthorName))
+                        : "Brak autora")
+                </td>
+
+                <td>@item.NumPages</td>
+                <td>@item.PublicationDate</td>
+                <td>@item.Language?.LanguageName</td>
+                <td>@item.Publisher?.PublisherName</td>
+
+                <td>
+                    <a asp-area="Gravity"
+                       asp-controller="Books"
+                       asp-action="Details"
+                       asp-route-id="@item.BookId">
+                        Szczegóły
+                    </a> |
+
+                    <a asp-area="Gravity"
+                       asp-controller="Books"
+                       asp-action="Edit"
+                       asp-route-id="@item.BookId">
+                        Edytuj
+                    </a> |
+
+                    <a asp-area="Gravity"
+                       asp-controller="Books"
+                       asp-action="Delete"
+                       asp-route-id="@item.BookId">
+                        Usuń
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<partial name="_Pager" model="Model" />
+

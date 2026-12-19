@@ -30,11 +30,21 @@ public class Program
                 builder.Configuration.GetConnectionString("Default")));
 
         builder.Services.AddScoped<IBookService, BookService>();
+        builder.Services.AddScoped<PublisherReportRepository>();
 
         // LAB 5 - Database First + SQLite (gravity.db)
+        
         builder.Services.AddDbContext<GravityContext>(options =>
+        {
             options.UseSqlite(
-                builder.Configuration.GetConnectionString("Gravity")));
+                builder.Configuration.GetConnectionString("Gravity"));
+
+            options.UseLazyLoadingProxies();
+
+            options.LogTo(Console.WriteLine, LogLevel.Information);
+        });
+
+                
 
         var app = builder.Build();
 

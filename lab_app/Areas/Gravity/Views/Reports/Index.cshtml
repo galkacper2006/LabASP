@@ -1,0 +1,78 @@
+@model List<lab_app.Services.PublisherStats>
+
+@{
+    ViewData["Title"] = "Raport ADO.NET";
+}
+
+<h1>Raport wydawców – ADO.NET</h1>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<form method="get" class="d-flex gap-2 mb-3">
+    <input name="search" value="@ViewBag.Search"
+           class="form-control" placeholder="Szukaj wydawcy" />
+
+    <input name="top" type="number" min="1" max="100"
+           value="@ViewBag.Top" class="form-control"
+           style="max-width:100px" />
+
+    <button class="btn btn-primary">Szukaj</button>
+</form>
+
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Wydawca</th>
+        <th>Liczba książek</th>
+        <th>Pierwszy rok</th>
+        <th>Ostatni rok</th>
+        <th>Śr. liczba stron</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.Name</td>
+            <td>@item.BookCount</td>
+            <td>@item.FirstYear</td>
+            <td>@item.LastYear</td>
+            <td>@item.AvgPages.ToString("F1")</td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+<h2>Scalanie wydawców</h2>
+
+<form asp-action="Merge" method="post">
+    <div class="mb-3">
+        <label>ID wydawcy do usunięcia</label>
+        <input type="number" name="fromId"
+               min="1" required class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>ID wydawcy docelowego</label>
+        <input type="number" name="toId"
+               min="1" required class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-danger"
+            onclick="return confirm('Czy na pewno scalić wydawców?');">
+        Scal wydawców
+    </button>
+</form>
+
+<a asp-area="Gravity" asp-controller="Books"
+   asp-action="Index">Powrót do książek</a>

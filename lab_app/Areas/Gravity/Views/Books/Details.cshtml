@@ -1,0 +1,70 @@
+@model lab_app.Gravity.Models.Book
+
+@{
+    ViewData["Title"] = "Szczegóły książki";
+}
+
+<h1>Szczegóły książki</h1>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"]
+    </div>
+}
+
+<dl class="row">
+    <dt class="col-sm-3">Tytuł</dt>
+    <dd class="col-sm-9">@Model.Title</dd>
+
+    <dt class="col-sm-3">ISBN-13</dt>
+    <dd class="col-sm-9">@Model.Isbn13</dd>
+
+    <dt class="col-sm-3">Liczba stron</dt>
+    <dd class="col-sm-9">@Model.NumPages</dd>
+
+    <dt class="col-sm-3">Data wydania</dt>
+    <dd class="col-sm-9">@Model.PublicationDate</dd>
+
+    <dt class="col-sm-3">Język</dt>
+    <dd class="col-sm-9">@Model.Language?.LanguageName</dd>
+
+    <dt class="col-sm-3">Wydawca</dt>
+    <dd class="col-sm-9">@Model.Publisher?.PublisherName</dd>
+
+    <dt class="col-sm-3">Autorzy</dt>
+    <dd class="col-sm-9">
+        @string.Join(", ", Model.Authors.Select(a => a.AuthorName))
+    </dd>
+</dl>
+
+<h3>Inne książki tych autorów</h3>
+
+@foreach (var author in Model.Authors.OrderBy(a => a.AuthorName))
+{
+    <h5>@author.AuthorName</h5>
+
+    <ul>
+        @foreach (var book in author.Books
+                      .Where(b => b.BookId != Model.BookId)
+                      .OrderBy(b => b.Title)
+                      .Take(10))
+        {
+            <li>
+                <a asp-area="Gravity"
+                   asp-controller="Books"
+                   asp-action="Details"
+                   asp-route-id="@book.BookId">
+                    @book.Title
+                </a>
+            </li>
+        }
+    </ul>
+}
+
+<a asp-action="Edit"
+   asp-route-id="@Model.BookId"
+   class="btn btn-primary">Edytuj</a>
+
+<a asp-action="Index"
+   class="btn btn-secondary">Powrót do listy</a>

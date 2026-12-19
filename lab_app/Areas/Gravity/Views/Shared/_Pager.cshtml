@@ -1,0 +1,46 @@
+﻿@model lab_app.Services.PagedResult<lab_app.Gravity.Models.Book>
+
+@{
+    string search = ViewBag.Search as string ?? "";
+}
+
+@if (Model.TotalPages > 1)
+{
+    <nav>
+        <ul class="pagination">
+            <li class="page-item">
+                <a class="page-link"
+                   asp-action="Index"
+                   asp-route-page="1"
+                   asp-route-search="@search">«</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link"
+                   asp-action="Index"
+                   asp-route-page="@(Math.Max(1, Model.Page - 1))"
+                   asp-route-search="@search">‹</a>
+            </li>
+
+            <li class="page-item disabled">
+                <span class="page-link">
+                    @Model.Page / @Model.TotalPages
+                </span>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link"
+                   asp-action="Index"
+                   asp-route-page="@(Math.Min(Model.TotalPages, Model.Page + 1))"
+                   asp-route-search="@search">›</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link"
+                   asp-action="Index"
+                   asp-route-page="@Model.TotalPages"
+                   asp-route-search="@search">»</a>
+            </li>
+        </ul>
+    </nav>
+}
